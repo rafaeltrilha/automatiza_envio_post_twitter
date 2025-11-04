@@ -1,0 +1,8 @@
+# Twitter API Configuration
+TWITTER_API_KEY = "your_api_key"
+TWITTER_API_SECRET = "your_api_secret"
+TWITTER_ACCESS_TOKEN = "your_access_token"
+TWITTER_ACCESS_TOKEN_SECRET = "your_access_token_secret"
+
+# Directory Settings
+POSTS_DIR = "posts"  # Directory where post content will be stored
